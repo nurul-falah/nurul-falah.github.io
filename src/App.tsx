@@ -20,6 +20,7 @@ import { Footer } from "@/components/layout/Footer";
 import { InfaqModal } from "@/components/infaq/InfaqModal";
 import { LayananModal } from "@/components/home/LayananModal";
 import { useI18n } from "@/i18n/LanguageProvider";
+import { trackPageview } from "@/lib/goatcounter";
 
 const STANDALONE_PAGES = new Set(["/ad-art", "/history", "/program-masjid", "/cara-berdonasi"]);
 
@@ -56,6 +57,13 @@ function resolveNavTarget(targetPath: string): { path: string; hash: string } {
     return { path: matched || `/${raw.slice(1)}`, hash: "" };
   }
   return { path: raw, hash };
+}
+
+function isLegacySectionHash(path: string): boolean {
+  if (path !== "/" || typeof window === "undefined") return false;
+  const hash = window.location.hash;
+  if (!hash) return false;
+  return Object.keys(SECTION_PATH_MAP).some((key) => SECTION_PATH_MAP[key] === hash);
 }
 
 function getInitialPath(): string {
@@ -128,6 +136,14 @@ export function App() {
   const [isInfaqOpen, setIsInfaqOpen] = useState(false);
   const [isLayananOpen, setIsLayananOpen] = useState(false);
   const [currentPath, setCurrentPath] = useState<string>(getInitialPath);
+
+  // Count each route once. This effect has to run before the legacy-hash
+  // rewrite below, which replaceState()s `/#pilar` into `/pilar`. Skipping the
+  // intermediate `/` keeps that visit as a single pageview.
+  useEffect(() => {
+    if (isLegacySectionHash(currentPath)) return;
+    trackPageview(currentPath);
+  }, [currentPath]);
 
   // Handle initial load for direct route visits (/pilar, /desain-masjid, etc.) or legacy hashes
   useEffect(() => {
