@@ -8,6 +8,7 @@ import { AdArtPage } from "@/components/home/AdArtPage";
 import { HistoryPage } from "@/components/history/HistoryPage";
 import { CaraBerdonasiPage } from "@/components/donate/CaraBerdonasiPage";
 import { ProgramMasjidPage } from "@/components/program/ProgramMasjidPage";
+import { KabarKegiatanSection } from "@/components/home/KabarKegiatanSection";
 import { RoutineProgramSection } from "@/components/home/RoutineProgramSection";
 import { LongTermProgramSection } from "@/components/home/LongTermProgramSection";
 import { DesainMasjidSection } from "@/components/home/DesainMasjidSection";
@@ -29,6 +30,7 @@ function isStandalonePage(path: string): boolean {
 }
 
 const SECTION_PATH_MAP: Record<string, string> = {
+  "/kabar-kegiatan": "#kabar-kegiatan",
   "/pilar": "#pilar",
   "/jadwal": "#jadwal",
   "/program": "#program",
@@ -246,6 +248,9 @@ export function App() {
 
           {/* 1. Jadwal Shalat */}
           <PrayerTimesWidget />
+
+          {/* 1b. Kabar Kegiatan */}
+          <KabarKegiatanSection onNavigate={handleNavigate} />
 
           {/* 2. 3 Pilar Nilai */}
           <PilarSection />

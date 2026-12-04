@@ -45,6 +45,7 @@ export function Footer({ onNavigate }: FooterProps) {
             <h4 className="text-white font-bold mb-3 uppercase tracking-wider text-xs">{tx("Navigasi Utama")}</h4>
             <ul className="space-y-2">
               <li><a href="/" onClick={(e) => handleLinkClick(e, "/")} className="hover:text-amber-300 transition">{tx("Beranda Utama")}</a></li>
+              <li><a href="/kabar-kegiatan" onClick={(e) => handleLinkClick(e, "/kabar-kegiatan")} className="hover:text-amber-300 transition">{tx("Kabar Kegiatan")}</a></li>
               <li><a href="/pilar" onClick={(e) => handleLinkClick(e, "/pilar")} className="hover:text-amber-300 transition">{tx("3 Pilar Nilai Dasar")}</a></li>
               <li><a href="/program-masjid" onClick={(e) => handleLinkClick(e, "/program-masjid")} className="hover:text-amber-300 transition">{tx("Program Masjid")}</a></li>
               <li><a href="/ad-art" onClick={(e) => handleLinkClick(e, "/ad-art")} className="hover:text-amber-300 transition text-amber-300 font-bold">{tx("AD/ART Organisasi DKM")}</a></li>
