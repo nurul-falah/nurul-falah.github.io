@@ -15,9 +15,9 @@ export const kabar: CatalogPart = {
     "Further communal work taking down the old building",
     "عمل جماعي متواصل لهدم المبنى القديم",
   ),
-  "Pembongkaran bangunan lama masjid dilanjutkan, dibantu dua alat berat. Warga kompak bergotong royong.": e(
-    "Taking down the mosque's old building continued, with help from two pieces of heavy equipment. Residents worked together.",
-    "استمر هدم مبنى المسجد القديم بمساعدة آلتين ثقيلتين. تعاون الأهالي في العمل الجماعي.",
+  "Gotong royong lanjutan pembongkaran bangunan lama Masjid Nurul Falah, dibantu dua alat berat. Setelah pembongkaran, struktur baru mulai terlihat dengan perancah (scaffolding) yang sudah terpasang. Jamaah dan warga juga ikut menyumbang konsumsi bagi para pekerja. Alhamdulillah, banyak jamaah sudah ikut berinfak melalui transfer untuk membantu biaya rangka baja ringan. Jazakumullahu khairan kepada semua yang telah membantu, baik tenaga, konsumsi, maupun infak.": e(
+    "Further communal work taking down the old Masjid Nurul Falah building continued, with help from two pieces of heavy equipment. After the demolition, the new structure began to show, with scaffolding already installed. The congregation and residents also contributed meals for the workers. Alhamdulillah, many in the congregation have already given infaq by transfer to help with the cost of the lightweight steel frame. Jazakumullahu khairan to everyone who has helped, whether with labor, meals, or infaq.",
+    "استمر العمل الجماعي لهدم مبنى مسجد نور الفلاح القديم بمساعدة آلتين ثقيلتين. بعد الهدم، بدأ الهيكل الجديد يظهر وقد رُكبت السقالات. كما ساهم المصلون والأهالي بالطعام للعمال. الحمد لله، كثير من المصلين شاركوا في الإنفاق عبر التحويل للمساعدة في تكلفة إطار الفولاذ الخفيف. جزاكم الله خيراً لكل من ساعد، سواء بالعمل أو بالطعام أو بالإنفاق.",
   ),
   "Sabtu, 28 November 2026": e("Saturday, 28 November 2026", "السبت، 28 نوفمبر 2026"),
   "Bakti lanjutan, bangunan lama mulai dirobohkan": e(
