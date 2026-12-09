@@ -32,7 +32,7 @@ export const kabarKegiatan: readonly KabarEntry[] = [
     date: "2026-12-04",
     dateLabel: "Jumat, 4 Desember 2026",
     title: "Gotong royong lanjutan pembongkaran bangunan lama",
-    body: "Pembongkaran bangunan lama masjid dilanjutkan, dibantu dua alat berat. Warga kompak bergotong royong.",
+    body: "Gotong royong lanjutan pembongkaran bangunan lama Masjid Nurul Falah, dibantu dua alat berat. Setelah pembongkaran, struktur baru mulai terlihat dengan perancah (scaffolding) yang sudah terpasang. Jamaah dan warga juga ikut menyumbang konsumsi bagi para pekerja. Alhamdulillah, banyak jamaah sudah ikut berinfak melalui transfer untuk membantu biaya rangka baja ringan. Jazakumullahu khairan kepada semua yang telah membantu, baik tenaga, konsumsi, maupun infak.",
   },
   {
     id: "2026-11-28-bakti-lanjutan",
