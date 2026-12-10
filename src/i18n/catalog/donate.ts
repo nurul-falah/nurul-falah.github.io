@@ -36,6 +36,19 @@ export const donate: CatalogPart = {
     "The record will appear in the Mosque building ledger or the Charity-box infaq ledger, according to its purpose.",
     "يظهر القيد في دفتر صندوق بناء المسجد أو دفتر إنفاق صندوق التبرع، بحسب وجهته.",
   ),
+  "Ketentuan Pengelolaan Infaq": e("Rules for Managing Infaq", "أحكام إدارة الإنفاق"),
+  "Infaq yang diberikan tanpa akad/peruntukan khusus dikelola oleh pengurus untuk kemaslahatan umat.": e(
+    "Infaq given without a specific agreement or designation is managed by the board for the common good of the community.",
+    "الإنفاق الذي يُقدَّم دون عقد أو تخصيص معيّن يديره القائمون لما فيه مصلحة الأمة.",
+  ),
+  "Infaq dengan tujuan khusus wajib digunakan sesuai niat pemberi.": e(
+    "Infaq given for a specific purpose must be used according to the giver's intention.",
+    "الإنفاق ذو الغرض الخاص يجب أن يُستخدم وفق نية المُعطي.",
+  ),
+  "Seluruh infaq dikelola secara amanah dan transparan.": e(
+    "All infaq is managed with trustworthiness and transparency.",
+    "تُدار جميع أموال الإنفاق بأمانة وشفافية.",
+  ),
   "Donasi bahan bangunan (wakaf material)": e(
     "Donations of building materials (material waqf)",
     "التبرع بمواد البناء (وقف المواد)",
