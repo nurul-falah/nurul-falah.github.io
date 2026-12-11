@@ -7,6 +7,7 @@ import {
   Landmark,
   Package,
   Printer,
+  ScrollText,
   Share2,
   ShieldAlert,
 } from "lucide-react";
@@ -24,6 +25,12 @@ const STEPS = [
   "Pada berita transfer, tuliskan nama donatur (atau 'Hamba Allah') dan keperluan, misalnya 'wakaf pembangunan' atau 'infaq'.",
   "Konfirmasi kepada panitia melalui tombol kontak di situs ini agar donasi segera tercatat di jurnal dan didoakan.",
   "Pencatatan akan muncul di Laporan Kas Bangunan Masjid atau Laporan Kas Infaq Kotak Amal, sesuai peruntukannya.",
+] as const;
+
+const KETENTUAN_INFAQ = [
+  "Infaq yang diberikan tanpa akad/peruntukan khusus dikelola oleh pengurus untuk kemaslahatan umat.",
+  "Infaq dengan tujuan khusus wajib digunakan sesuai niat pemberi.",
+  "Seluruh infaq dikelola secara amanah dan transparan.",
 ] as const;
 
 export interface CaraBerdonasiPageProps {
@@ -225,6 +232,30 @@ export function CaraBerdonasiPage({ onBackToHome, onNavigate }: CaraBerdonasiPag
               {tx("Laporan Kas Infaq Kotak Amal")}
             </a>
           </div>
+        </section>
+
+        <section
+          id="ketentuan-pengelolaan-infaq"
+          className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 scroll-mt-36"
+        >
+          <div className="flex items-center gap-3 mb-5">
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-emerald-800">
+              <ScrollText className="h-6 w-6" />
+            </div>
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
+              {tx("Ketentuan Pengelolaan Infaq")}
+            </h2>
+          </div>
+          <ol className="space-y-4">
+            {KETENTUAN_INFAQ.map((point, index) => (
+              <li key={point} className="flex gap-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-900 text-sm font-bold">
+                  {index + 1}
+                </span>
+                <span>{tx(point)}</span>
+              </li>
+            ))}
+          </ol>
         </section>
 
         <section
