@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { HeartHandshake, Menu, X, TrendingUp } from "lucide-react";
 import { useI18n } from "@/i18n/LanguageProvider";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
+import { PLAN_PAGE_LABEL } from "@/i18n/planPageLabel";
 
 export interface NavbarProps {
   onOpenInfaq?: () => void;
@@ -14,7 +15,7 @@ export function Navbar({
   currentPath = "/",
   onNavigate,
 }: NavbarProps) {
-  const { tx } = useI18n();
+  const { tx, locale } = useI18n();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks: {
@@ -25,6 +26,7 @@ export function Navbar({
     mobileOnly?: boolean;
   }[] = [
     { label: tx("Berita"), shortLabel: tx("Berita"), href: "/news" },
+    { label: PLAN_PAGE_LABEL[locale], shortLabel: PLAN_PAGE_LABEL[locale], href: "/plan" },
     { label: tx("Pilar Nilai"), shortLabel: tx("Pilar"), href: "/pilar" },
     { label: tx("Program Masjid"), shortLabel: tx("Program"), href: "/program-masjid" },
     { label: "AD/ART", shortLabel: "AD/ART", href: "/ad-art" },
