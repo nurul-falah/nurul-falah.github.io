@@ -8,6 +8,7 @@ import { AdArtPage } from "@/components/home/AdArtPage";
 import { HistoryPage } from "@/components/history/HistoryPage";
 import { CaraBerdonasiPage } from "@/components/donate/CaraBerdonasiPage";
 import { ProgramMasjidPage } from "@/components/program/ProgramMasjidPage";
+import { NewsPage } from "@/components/news/NewsPage";
 import { KabarKegiatanSection } from "@/components/home/KabarKegiatanSection";
 import { RoutineProgramSection } from "@/components/home/RoutineProgramSection";
 import { LongTermProgramSection } from "@/components/home/LongTermProgramSection";
@@ -23,7 +24,7 @@ import { LayananModal } from "@/components/home/LayananModal";
 import { useI18n } from "@/i18n/LanguageProvider";
 import { trackPageview } from "@/lib/goatcounter";
 
-const STANDALONE_PAGES = new Set(["/ad-art", "/history", "/program-masjid", "/cara-berdonasi"]);
+const STANDALONE_PAGES = new Set(["/ad-art", "/history", "/program-masjid", "/cara-berdonasi", "/news"]);
 
 function isStandalonePage(path: string): boolean {
   return STANDALONE_PAGES.has(path);
@@ -230,6 +231,10 @@ export function App() {
       ) : currentPath === "/program-masjid" ? (
         <main id="konten" className="flex-1">
           <ProgramMasjidPage onNavigate={handleNavigate} />
+        </main>
+      ) : currentPath === "/news" ? (
+        <main id="konten" className="flex-1">
+          <NewsPage onNavigate={handleNavigate} />
         </main>
       ) : currentPath === "/cara-berdonasi" ? (
         <main id="konten" className="flex-1">

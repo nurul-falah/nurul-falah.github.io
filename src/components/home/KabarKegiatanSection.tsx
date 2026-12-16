@@ -1,5 +1,5 @@
 import React from "react";
-import { Calendar, HeartHandshake, Newspaper, Users } from "lucide-react";
+import { ArrowRight, Calendar, HeartHandshake, Newspaper, Users } from "lucide-react";
 import { kabarKegiatan, type KabarEntry } from "@/data/kabar";
 import { useI18n } from "@/i18n/LanguageProvider";
 
@@ -7,7 +7,10 @@ export interface KabarKegiatanSectionProps {
   onNavigate?: (path: string) => void;
 }
 
-function DateBadge({ entry }: { entry: KabarEntry }) {
+/** How many of the newest Kabar Kegiatan entries the home page shows. The rest are on /news. */
+const HOME_KABAR_LIMIT = 2;
+
+export function DateBadge({ entry }: { entry: KabarEntry }) {
   const { tx } = useI18n();
   const rutin = entry.kind === "rutin";
   const label = tx(entry.dateLabel);
@@ -36,6 +39,36 @@ function DateBadge({ entry }: { entry: KabarEntry }) {
   );
 }
 
+export interface KabarEntryCardProps {
+  entry: KabarEntry;
+  /** Show the "Terbaru" badge (first entry in the full list). */
+  newest?: boolean;
+}
+
+/** One Kabar Kegiatan card. Shared by the home section and the News page. */
+export function KabarEntryCard({ entry, newest = false }: KabarEntryCardProps) {
+  const { tx } = useI18n();
+
+  return (
+    <article className="min-w-0 rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm sm:p-6">
+      <div className="flex flex-wrap items-center gap-2">
+        <DateBadge entry={entry} />
+        {newest && (
+          <span className="inline-flex rounded-full bg-[#059669] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
+            {tx("Terbaru")}
+          </span>
+        )}
+      </div>
+      <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 sm:text-lg">
+        {tx(entry.title)}
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">
+        {tx(entry.body)}
+      </p>
+    </article>
+  );
+}
+
 export function KabarKegiatanSection({ onNavigate }: KabarKegiatanSectionProps) {
   const { tx } = useI18n();
 
@@ -43,6 +76,12 @@ export function KabarKegiatanSection({ onNavigate }: KabarKegiatanSectionProps) 
     if (!onNavigate) return;
     event.preventDefault();
     onNavigate("/wakaf-pembangunan");
+  };
+
+  const openNews = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!onNavigate) return;
+    event.preventDefault();
+    onNavigate("/news");
   };
 
   return (
@@ -69,27 +108,23 @@ export function KabarKegiatanSection({ onNavigate }: KabarKegiatanSectionProps) 
         </div>
 
         <ol className="space-y-4">
-          {kabarKegiatan.map((entry, index) => (
+          {kabarKegiatan.slice(0, HOME_KABAR_LIMIT).map((entry, index) => (
             <li key={entry.id}>
-              <article className="min-w-0 rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm sm:p-6">
-                <div className="flex flex-wrap items-center gap-2">
-                  <DateBadge entry={entry} />
-                  {index === 0 && (
-                    <span className="inline-flex rounded-full bg-[#059669] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
-                      {tx("Terbaru")}
-                    </span>
-                  )}
-                </div>
-                <h3 className="mt-3 text-base font-bold leading-snug text-slate-900 sm:text-lg">
-                  {tx(entry.title)}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">
-                  {tx(entry.body)}
-                </p>
-              </article>
+              <KabarEntryCard entry={entry} newest={index === 0} />
             </li>
           ))}
         </ol>
+
+        <div className="mt-6 text-center">
+          <a
+            href="/news"
+            onClick={openNews}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-300 bg-white px-5 py-2.5 text-sm font-semibold text-emerald-800 shadow-sm transition hover:border-emerald-400 hover:bg-emerald-50 sm:w-auto"
+          >
+            {tx("Lihat semua")}
+            <ArrowRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
+          </a>
+        </div>
 
         <aside className="mt-6 min-w-0 rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-amber-50 p-4 sm:p-6">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
