@@ -75,6 +75,14 @@ export const program: CatalogPart = {
   Ceramah: e("Ceramah (Islamic talk)", "الخطابة الدينية"),
   "Hafalan Surat Juz Amma": e("Memorising the surahs of Juz Amma", "حفظ سور جزء عم"),
   "Baca Kitab Gundul": e("Reading unvowelled classical Arabic texts (kitab gundul)", "قراءة الكتب التراثية غير المشكولة"),
+  "Kajian Bapak-bapak Keliling Mushola": e(
+    "Men's study circle rotating among the musholas",
+    "حلقة الرجال المتنقلة بين المصليات",
+  ),
+  "Kajian mingguan bapak-bapak diadakan bergiliran di mushola-mushola sekitar, sebulan sekali, agar mushola lebih makmur.": e(
+    "The men's weekly study circle is held in turn at the surrounding musholas, once a month, so that the musholas become more prosperous.",
+    "تُقام الحلقة الأسبوعية للرجال بالتناوب في المصليات المجاورة، مرة كل شهر، لتعمير المصليات.",
+  ),
   "Salah satu tujuannya adalah menghidupkan siklus ekonomi para UMKM.": e(
     "One of its goals is to bring the local small businesses (UMKM) economy to life.",
     "من أهدافها تنشيط الدورة الاقتصادية للمشاريع الصغيرة والمتوسطة المحلية.",

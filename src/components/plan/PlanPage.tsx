@@ -1,5 +1,6 @@
 import React from "react";
-import { ArrowLeft, BookOpenCheck, ClipboardList, Trophy, Volume2 } from "lucide-react";
+import { ArrowLeft, BookOpenCheck, ClipboardList, Landmark, Trophy, Volume2 } from "lucide-react";
+import { TaskRecapSection } from "@/components/home/TaskRecapSection";
 import { RENCANA_CATEGORIES_LABEL, RENCANA_STATUS, rencanaKerja } from "@/data/rencanaKerja";
 import { PLAN_PAGE_LABEL } from "@/i18n/planPageLabel";
 import { useI18n } from "@/i18n/LanguageProvider";
@@ -12,9 +13,10 @@ const RENCANA_ICONS = {
   "santri-kajian": BookOpenCheck,
   "adzan-maghrib-anak": Volume2,
   "lomba-tahunan": Trophy,
+  "kajian-keliling-mushola": Landmark,
 } as Record<string, typeof Trophy>;
 
-/** Plan page (/plan): the DKM rencana kerja, each item marked as a plan. */
+/** Plan page (/plan): the DKM rencana kerja, each item marked as a plan, then the Rekap Pelaksanaan Tugas. */
 export function PlanPage({ onNavigate }: PlanPageProps) {
   const { tx, locale } = useI18n();
 
@@ -93,6 +95,9 @@ export function PlanPage({ onNavigate }: PlanPageProps) {
             })}
           </ul>
         </section>
+
+        {/* Rekap Pelaksanaan Tugas, moved here from the home page */}
+        <TaskRecapSection defaultOpen />
       </div>
     </div>
   );

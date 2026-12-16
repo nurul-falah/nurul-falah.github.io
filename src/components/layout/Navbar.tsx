@@ -35,7 +35,6 @@ export function Navbar({
     { label: tx("Wakaf Pembangunan"), shortLabel: tx("Wakaf"), href: "/wakaf-pembangunan", highlight: true },
     { label: tx("Skema Pendanaan"), shortLabel: tx("Pendanaan"), href: "/pendanaan" },
     { label: tx("Cara Berdonasi"), shortLabel: tx("Cara Berdonasi"), href: "/cara-berdonasi", mobileOnly: true },
-    { label: tx("Rekap Tugas"), shortLabel: tx("Tugas"), href: "/rekap-tugas" },
   ];
 
   const handleNavClick = (

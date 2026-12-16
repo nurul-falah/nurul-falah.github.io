@@ -1,5 +1,5 @@
 /**
- * Rencana kerja DKM shown on the Program Masjid page.
+ * Rencana kerja DKM shown on the Plan page (/plan).
  * These are plans, not running programmes: each item is rendered with a "Rencana" badge.
  */
 export interface RencanaKerjaItem {
@@ -27,6 +27,11 @@ export const rencanaKerja: readonly RencanaKerjaItem[] = [
     desc: "Mengadakan lomba rutin tahunan dengan lima kategori.",
     categories: ["Adzan", "Qori", "Ceramah", "Hafalan Surat Juz Amma", "Baca Kitab Gundul"],
     goal: "Salah satu tujuannya adalah menghidupkan siklus ekonomi para UMKM.",
+  },
+  {
+    id: "kajian-keliling-mushola",
+    title: "Kajian Bapak-bapak Keliling Mushola",
+    desc: "Kajian mingguan bapak-bapak diadakan bergiliran di mushola-mushola sekitar, sebulan sekali, agar mushola lebih makmur.",
   },
 ];
 

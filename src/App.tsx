@@ -16,7 +16,6 @@ import { LongTermProgramSection } from "@/components/home/LongTermProgramSection
 import { DesainMasjidSection } from "@/components/home/DesainMasjidSection";
 import { WakafPembangunanSection } from "@/components/home/WakafPembangunanSection";
 import { PendanaanSection } from "@/components/home/PendanaanSection";
-import { TaskRecapSection } from "@/components/home/TaskRecapSection";
 import { OrganizationSection } from "@/components/home/OrganizationSection";
 import { StrukturOrganisasiSection } from "@/components/home/StrukturOrganisasiSection";
 import { Footer } from "@/components/layout/Footer";
@@ -40,7 +39,6 @@ const SECTION_PATH_MAP: Record<string, string> = {
   "/desain-masjid": "#desain-masjid",
   "/wakaf-pembangunan": "#wakaf-pembangunan",
   "/pendanaan": "#pendanaan",
-  "/rekap-tugas": "#rekap-tugas",
   "/struktur-organisasi": "#struktur-organisasi",
 };
 
@@ -77,7 +75,22 @@ function getInitialPath(): string {
     return "/ad-art";
   }
   const cleaned = window.location.pathname.replace(/\/+$/, "");
+  // The rekap tugas moved from the home page to /plan: old links land there.
+  if (cleaned === LEGACY_REKAP_PATH) return "/plan";
+  if ((cleaned === "" || cleaned === "/") && window.location.hash === "#rekap-tugas") return "/plan";
   return cleaned === "" ? "/" : cleaned;
+}
+
+/** Old home-section path of the Rekap Pelaksanaan Tugas, now on /plan. */
+const LEGACY_REKAP_PATH = "/rekap-tugas";
+
+/** Rewrites old /rekap-tugas (or /#rekap-tugas) URLs to /plan#rekap-tugas. */
+function redirectLegacyRekap(): void {
+  if (typeof window === "undefined") return;
+  const cleaned = window.location.pathname.replace(/\/+$/, "") || "/";
+  if (cleaned === LEGACY_REKAP_PATH || (cleaned === "/" && window.location.hash === "#rekap-tugas")) {
+    window.history.replaceState({}, "", "/plan#rekap-tugas");
+  }
 }
 
 function hashElementId(): string {
@@ -91,7 +104,7 @@ function hashElementId(): string {
 }
 
 function scrollStandalonePage(path: string) {
-  if (path !== "/program-masjid") {
+  if (path !== "/program-masjid" && path !== "/plan") {
     window.scrollTo({ top: 0, behavior: "smooth" });
     return;
   }
@@ -151,6 +164,7 @@ export function App() {
 
   // Handle initial load for direct route visits (/pilar, /desain-masjid, etc.) or legacy hashes
   useEffect(() => {
+    redirectLegacyRekap();
     if (isStandalonePage(currentPath)) {
       scrollStandalonePage(currentPath);
       return;
@@ -181,6 +195,7 @@ export function App() {
 
   useEffect(() => {
     const handlePopState = () => {
+      redirectLegacyRekap();
       const path = getInitialPath();
       setCurrentPath(path);
       if (isStandalonePage(path)) {
@@ -194,7 +209,11 @@ export function App() {
   }, []);
 
   const handleNavigate = useCallback((targetPath: string) => {
-    const { path, hash } = resolveNavTarget(targetPath);
+    let { path, hash } = resolveNavTarget(targetPath);
+    if (path === LEGACY_REKAP_PATH) {
+      path = "/plan";
+      hash = "#rekap-tugas";
+    }
     setCurrentPath(path);
     window.history.pushState({ path }, "", hash ? `${path}${hash}` : path);
 
@@ -292,8 +311,6 @@ export function App() {
           {/* 6. Skema Pendanaan */}
           <PendanaanSection onOpenWakaf={() => setIsInfaqOpen(true)} />
 
-          {/* 7. Rekap Pelaksanaan Tugas */}
-          <TaskRecapSection defaultOpen={currentPath === "/rekap-tugas"} />
 
           {/* Layanan & Sekretariat */}
           <OrganizationSection />
