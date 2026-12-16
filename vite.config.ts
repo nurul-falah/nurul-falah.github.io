@@ -8,6 +8,7 @@ const SPA_ROUTES = [
   "ad-art",
   "history",
   "cara-berdonasi",
+  "news",
   "kabar-kegiatan",
   "pilar",
   "jadwal",

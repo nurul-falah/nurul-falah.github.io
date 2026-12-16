@@ -3,6 +3,8 @@ import { e, type CatalogPart } from "./entry";
 /** Kabar Kegiatan section, nav label, and the verified activity notes. */
 export const kabar: CatalogPart = {
   "Kabar Kegiatan": e("Activity news", "أخبار الأنشطة"),
+  Berita: e("News", "الأخبار"),
+  "Lihat semua": e("See all", "عرض الكل"),
   Kabar: e("News", "الأخبار"),
   "Kabar Jamaah": e("News from the congregation", "أخبار المصلين"),
   "Cerita singkat kegiatan warga di Masjid Nurul Falah. Kabar terbaru ada di atas.": e(
