@@ -67,8 +67,8 @@ export const kabar: CatalogPart = {
     "Lightweight steel roof frame installed beside Masjid Nurul Falah",
     "إطار السقف من الفولاذ الخفيف مركّب بجوار مسجد نور الفلاح",
   ),
-  "Tiang baja berdiri di samping Masjid Nurul Falah sebelum rangka atap terpasang": e(
-    "Steel posts standing beside Masjid Nurul Falah before the roof frame was installed",
-    "أعمدة فولاذية قائمة بجوار مسجد نور الفلاح قبل تركيب إطار السقف",
+  "Puing pembongkaran bangunan lama dan perancah di samping Masjid Nurul Falah": e(
+    "Demolition rubble of the old building and scaffolding beside Masjid Nurul Falah",
+    "أنقاض هدم المبنى القديم والسقالات بجوار مسجد نور الفلاح",
   ),
 };

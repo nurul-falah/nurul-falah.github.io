@@ -61,10 +61,10 @@ export const kabarKegiatan: readonly KabarEntry[] = [
     title: "Gotong royong lanjutan pembongkaran bangunan lama",
     body: "Gotong royong lanjutan pembongkaran bangunan lama Masjid Nurul Falah, dibantu dua alat berat. Setelah pembongkaran, struktur baru mulai terlihat dengan perancah (scaffolding) yang sudah terpasang. Jamaah dan warga juga ikut menyumbang konsumsi bagi para pekerja. Alhamdulillah, banyak jamaah sudah ikut berinfak melalui transfer untuk membantu biaya rangka baja ringan. Jazakumullahu khairan kepada semua yang telah membantu, baik tenaga, konsumsi, maupun infak.",
     image: {
-      src: "/images/berita/tiang-baja-sebelum-rangka-atap.webp",
-      width: 1200,
-      height: 900,
-      alt: "Tiang baja berdiri di samping Masjid Nurul Falah sebelum rangka atap terpasang",
+      src: "/images/berita/2026-12-04-setelah-bongkar.webp",
+      width: 899,
+      height: 1599,
+      alt: "Puing pembongkaran bangunan lama dan perancah di samping Masjid Nurul Falah",
     },
   },
   {
