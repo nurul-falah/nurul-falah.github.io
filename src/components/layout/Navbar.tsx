@@ -24,8 +24,7 @@ export function Navbar({
     highlight?: boolean;
     mobileOnly?: boolean;
   }[] = [
-    { label: tx("News"), shortLabel: tx("News"), href: "/news" },
-    { label: tx("Kabar Kegiatan"), shortLabel: tx("Kabar"), href: "/kabar-kegiatan" },
+    { label: tx("Berita"), shortLabel: tx("Berita"), href: "/news" },
     { label: tx("Pilar Nilai"), shortLabel: tx("Pilar"), href: "/pilar" },
     { label: tx("Program Masjid"), shortLabel: tx("Program"), href: "/program-masjid" },
     { label: "AD/ART", shortLabel: "AD/ART", href: "/ad-art" },

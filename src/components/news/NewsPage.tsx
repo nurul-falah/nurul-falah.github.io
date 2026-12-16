@@ -34,7 +34,7 @@ export function NewsPage({ onNavigate }: NewsPageProps) {
           <p className="text-xs font-semibold uppercase tracking-wider text-amber-300">
             {tx("Masjid Nurul Falah Sukatani")}
           </p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-5xl">{tx("News")}</h1>
+          <h1 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-5xl">{tx("Berita")}</h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-emerald-100 sm:text-lg">
             {tx("Cerita singkat kegiatan warga di Masjid Nurul Falah. Kabar terbaru ada di atas.")}
           </p>
