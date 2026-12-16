@@ -27,6 +27,14 @@ export type KabarEntry = KabarTanggal | KabarRutin;
 
 export const kabarKegiatan: readonly KabarEntry[] = [
   {
+    id: "2026-12-16-progres-pembangunan",
+    kind: "tanggal",
+    date: "2026-12-16",
+    dateLabel: "Rabu, 16 Desember 2026",
+    title: "Rangka atap baja ringan sudah terpasang",
+    body: "Alhamdulillah, rangka atap baja ringan Masjid Nurul Falah telah terpasang pada 12 Desember 2026. Pemasangan tiang ditargetkan selesai pada 17 Desember 2026. Terima kasih kepada seluruh jamaah atas dukungan dan doanya. Mohon doa dan partisipasi jamaah agar pembangunan masjid berjalan lancar hingga selesai.",
+  },
+  {
     id: "2026-12-04-gotong-royong",
     kind: "tanggal",
     date: "2026-12-04",

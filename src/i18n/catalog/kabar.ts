@@ -10,6 +10,15 @@ export const kabar: CatalogPart = {
     "نبذة قصيرة عن أنشطة أهل مسجد نور الفلاح. أحدث الأخبار في الأعلى.",
   ),
   Terbaru: e("Newest", "الأحدث"),
+  "Rabu, 16 Desember 2026": e("Wednesday, 16 December 2026", "الأربعاء، 16 ديسمبر 2026"),
+  "Rangka atap baja ringan sudah terpasang": e(
+    "The lightweight steel roof frame is now installed",
+    "تم تركيب إطار السقف من الفولاذ الخفيف",
+  ),
+  "Alhamdulillah, rangka atap baja ringan Masjid Nurul Falah telah terpasang pada 12 Desember 2026. Pemasangan tiang ditargetkan selesai pada 17 Desember 2026. Terima kasih kepada seluruh jamaah atas dukungan dan doanya. Mohon doa dan partisipasi jamaah agar pembangunan masjid berjalan lancar hingga selesai.": e(
+    "Alhamdulillah, the lightweight steel roof frame of Masjid Nurul Falah was installed on 12 December 2026. Installation of the pillars is targeted to be completed on 17 December 2026. Thank you to all the congregation for your support and prayers. We ask for your prayers and participation so that the building of the mosque may go smoothly until it is finished.",
+    "الحمد لله، تم تركيب إطار سقف مسجد نور الفلاح من الفولاذ الخفيف في 12 ديسمبر 2026. ومن المستهدف أن يكتمل تركيب الأعمدة في 17 ديسمبر 2026. شكراً لجميع المصلين على دعمهم ودعائهم. نرجو دعاءكم ومشاركتكم حتى يسير بناء المسجد بيسر حتى يكتمل.",
+  ),
   "Jumat, 4 Desember 2026": e("Friday, 4 December 2026", "الجمعة، 4 ديسمبر 2026"),
   "Gotong royong lanjutan pembongkaran bangunan lama": e(
     "Further communal work taking down the old building",
