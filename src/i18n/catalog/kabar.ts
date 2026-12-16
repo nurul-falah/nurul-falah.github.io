@@ -63,4 +63,12 @@ export const kabar: CatalogPart = {
     "يا أهل المسجد، تعالوا نشارك في العمل الجماعي القادم وندعم بناء المسجد.",
   ),
   "Lihat Wakaf Pembangunan": e("See the construction waqf", "اطلعوا على وقف البناء"),
+  "Rangka atap baja ringan terpasang di samping Masjid Nurul Falah": e(
+    "Lightweight steel roof frame installed beside Masjid Nurul Falah",
+    "إطار السقف من الفولاذ الخفيف مركّب بجوار مسجد نور الفلاح",
+  ),
+  "Puing pembongkaran bangunan lama dan perancah di samping Masjid Nurul Falah": e(
+    "Demolition rubble of the old building and scaffolding beside Masjid Nurul Falah",
+    "أنقاض هدم المبنى القديم والسقالات بجوار مسجد نور الفلاح",
+  ),
 };

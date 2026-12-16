@@ -4,6 +4,17 @@
  * Copy is Bahasa Indonesia and is translated through the i18n catalog.
  */
 
+/** Optional photo shown at the top of a Kabar card. */
+export interface KabarImage {
+  /** Path under public/, e.g. "/images/berita/....webp". */
+  src: string;
+  /** Intrinsic pixel size, so the browser reserves space (no layout shift). */
+  width: number;
+  height: number;
+  /** Indonesian alt text; translated through the i18n catalog. */
+  alt: string;
+}
+
 export interface KabarTanggal {
   id: string;
   kind: "tanggal";
@@ -13,6 +24,7 @@ export interface KabarTanggal {
   dateLabel: string;
   title: string;
   body: string;
+  image?: KabarImage;
 }
 
 export interface KabarRutin {
@@ -21,6 +33,7 @@ export interface KabarRutin {
   dateLabel: string;
   title: string;
   body: string;
+  image?: KabarImage;
 }
 
 export type KabarEntry = KabarTanggal | KabarRutin;
@@ -33,6 +46,12 @@ export const kabarKegiatan: readonly KabarEntry[] = [
     dateLabel: "Rabu, 16 Desember 2026",
     title: "Rangka atap baja ringan sudah terpasang",
     body: "Alhamdulillah, rangka atap baja ringan Masjid Nurul Falah telah terpasang pada 12 Desember 2026. Pemasangan tiang ditargetkan selesai pada 17 Desember 2026. Terima kasih kepada seluruh jamaah atas dukungan dan doanya. Mohon doa dan partisipasi jamaah agar pembangunan masjid berjalan lancar hingga selesai.",
+    image: {
+      src: "/images/berita/2026-12-16-rangka-atap.webp",
+      width: 1200,
+      height: 900,
+      alt: "Rangka atap baja ringan terpasang di samping Masjid Nurul Falah",
+    },
   },
   {
     id: "2026-12-04-gotong-royong",
@@ -41,6 +60,12 @@ export const kabarKegiatan: readonly KabarEntry[] = [
     dateLabel: "Jumat, 4 Desember 2026",
     title: "Gotong royong lanjutan pembongkaran bangunan lama",
     body: "Gotong royong lanjutan pembongkaran bangunan lama Masjid Nurul Falah, dibantu dua alat berat. Setelah pembongkaran, struktur baru mulai terlihat dengan perancah (scaffolding) yang sudah terpasang. Jamaah dan warga juga ikut menyumbang konsumsi bagi para pekerja. Alhamdulillah, banyak jamaah sudah ikut berinfak melalui transfer untuk membantu biaya rangka baja ringan. Jazakumullahu khairan kepada semua yang telah membantu, baik tenaga, konsumsi, maupun infak.",
+    image: {
+      src: "/images/berita/2026-12-04-setelah-bongkar.webp",
+      width: 899,
+      height: 1599,
+      alt: "Puing pembongkaran bangunan lama dan perancah di samping Masjid Nurul Falah",
+    },
   },
   {
     id: "2026-11-28-bakti-lanjutan",

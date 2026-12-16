@@ -49,8 +49,10 @@ export interface KabarEntryCardProps {
 export function KabarEntryCard({ entry, newest = false }: KabarEntryCardProps) {
   const { tx } = useI18n();
 
-  return (
-    <article className="min-w-0 rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm sm:p-6">
+  const image = entry.image;
+
+  const content = (
+    <>
       <div className="flex flex-wrap items-center gap-2">
         <DateBadge entry={entry} />
         {newest && (
@@ -65,6 +67,29 @@ export function KabarEntryCard({ entry, newest = false }: KabarEntryCardProps) {
       <p className="mt-2 text-sm leading-relaxed text-slate-700 sm:text-base">
         {tx(entry.body)}
       </p>
+    </>
+  );
+
+  if (!image) {
+    return (
+      <article className="min-w-0 rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm sm:p-6">
+        {content}
+      </article>
+    );
+  }
+
+  return (
+    <article className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+      <img
+        src={image.src}
+        alt={tx(image.alt)}
+        width={image.width}
+        height={image.height}
+        loading="lazy"
+        decoding="async"
+        className="block aspect-[4/3] h-auto w-full bg-slate-200 object-cover"
+      />
+      <div className="p-4 sm:p-6">{content}</div>
     </article>
   );
 }
