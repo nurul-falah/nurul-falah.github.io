@@ -43,4 +43,48 @@ export const program: CatalogPart = {
     "Outreach in Ramadan and on the major Islamic days (PHBI), by the Imarah Division.",
     "بيان رمضان وأيام الإسلام الكبرى (PHBI) من قسم العمارة.",
   ),
+  "Rencana Kerja": e("Work plan", "خطة العمل"),
+  "Rencana kerja DKM yang belum mulai berjalan.": e(
+    "DKM work-plan items that have not started yet.",
+    "بنود خطة عمل الهيئة التي لم يبدأ تنفيذها بعد.",
+  ),
+  "Santri Pulang Kampung Mengisi Kajian": e(
+    "Santri home in the village fill the study circles",
+    "طلاب العلم العائدون إلى القرية يملؤون الحلقات",
+  ),
+  "Saat santri ada di kampung halaman, minta mereka untuk mengisi acara kajian mingguan bapak-bapak dan ibu-ibu.": e(
+    "When the santri are back in their home village, ask them to lead the weekly study circles for the men and the women.",
+    "عندما يكون طلاب العلم في قريتهم، يُطلب منهم أن يتولوا الحلقة الأسبوعية للرجال والنساء.",
+  ),
+  "Jadwal Adzan Maghrib Rutin untuk Anak-anak": e(
+    "Regular Maghrib adhan rota for children",
+    "جدول منتظم لأذان المغرب للأطفال",
+  ),
+  "Memberikan jadwal adzan Maghrib rutin kepada anak kecil.": e(
+    "Giving young children a regular turn in the Maghrib adhan rota.",
+    "منح الأطفال الصغار دوراً منتظماً في أذان المغرب.",
+  ),
+  "Lomba Rutin Tahunan": e("Annual competition", "مسابقة سنوية منتظمة"),
+  "Mengadakan lomba rutin tahunan dengan lima kategori.": e(
+    "Holding an annual competition with five categories.",
+    "إقامة مسابقة سنوية منتظمة بخمس فئات.",
+  ),
+  "Kategori lomba:": e("Competition categories:", "فئات المسابقة:"),
+  Adzan: e("Adhan (call to prayer)", "الأذان"),
+  Qori: e("Qari (Qur'an recitation)", "تلاوة القرآن"),
+  Ceramah: e("Ceramah (Islamic talk)", "الخطابة الدينية"),
+  "Hafalan Surat Juz Amma": e("Memorising the surahs of Juz Amma", "حفظ سور جزء عم"),
+  "Baca Kitab Gundul": e("Reading unvowelled classical Arabic texts (kitab gundul)", "قراءة الكتب التراثية غير المشكولة"),
+  "Kajian Bapak-bapak Keliling Mushola": e(
+    "Men's study circle rotating among the musholas",
+    "حلقة الرجال المتنقلة بين المصليات",
+  ),
+  "Kajian mingguan bapak-bapak diadakan bergiliran di mushola-mushola sekitar, sebulan sekali, agar mushola lebih makmur.": e(
+    "The men's weekly study circle is held in turn at the surrounding musholas, once a month, so that the musholas become more prosperous.",
+    "تُقام الحلقة الأسبوعية للرجال بالتناوب في المصليات المجاورة، مرة كل شهر، لتعمير المصليات.",
+  ),
+  "Salah satu tujuannya adalah menghidupkan siklus ekonomi para UMKM.": e(
+    "One of its goals is to bring the local small businesses (UMKM) economy to life.",
+    "من أهدافها تنشيط الدورة الاقتصادية للمشاريع الصغيرة والمتوسطة المحلية.",
+  ),
 };

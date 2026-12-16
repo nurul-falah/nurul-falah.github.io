@@ -55,7 +55,7 @@ export function Footer({ onNavigate }: FooterProps) {
               <li><a href="/wakaf-pembangunan" onClick={(e) => handleLinkClick(e, "/wakaf-pembangunan")} className="hover:text-amber-300 transition">{tx("Wakaf Pembangunan")}</a></li>
               <li><a href="/pendanaan" onClick={(e) => handleLinkClick(e, "/pendanaan")} className="hover:text-amber-300 transition">{tx("Skema Pendanaan")}</a></li>
               <li><a href="/cara-berdonasi" onClick={(e) => handleLinkClick(e, "/cara-berdonasi")} className="hover:text-amber-300 transition">{tx("Cara Berdonasi")}</a></li>
-              <li><a href="/rekap-tugas" onClick={(e) => handleLinkClick(e, "/rekap-tugas")} className="hover:text-amber-300 transition">{tx("Rekap Tugas DKM")}</a></li>
+              <li><a href="/plan#rekap-tugas" onClick={(e) => handleLinkClick(e, "/plan#rekap-tugas")} className="hover:text-amber-300 transition">{tx("Rekap Tugas DKM")}</a></li>
             </ul>
           </div>
 
