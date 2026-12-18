@@ -1,6 +1,16 @@
 import { e, type CatalogPart } from "./entry";
 
 export const content: CatalogPart = {
+  "16 Desember 2026": e("16 December 2026", "16 ديسمبر 2026"),
+  "18 Desember 2026": e("18 December 2026", "18 ديسمبر 2026"),
+  "Rangka atap baja ringan yang sudah terpasang di samping Masjid Nurul Falah.": e(
+    "The lightweight steel roof frame installed beside Masjid Nurul Falah.",
+    "إطار السقف من الفولاذ الخفيف بعد تركيبه بجوار مسجد نور الفلاح.",
+  ),
+  "Area teras masjid yang sudah dibongkar, dengan rangka baja di atasnya dan puing di bagian depan.": e(
+    "The demolished mosque terrace area, with the steel frame above it and rubble in the foreground.",
+    "منطقة شرفة المسجد التي تم هدمها، مع الهيكل الفولاذي فوقها والأنقاض في المقدمة.",
+  ),
   "Operasional, Infaq & Wakaf Pembangunan": e(
     "Operations, infaq, and construction waqf",
     "التشغيل والإنفاق ووقف البناء",

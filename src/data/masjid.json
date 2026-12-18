@@ -197,6 +197,44 @@
         }
       ],
       "id": "teras-utara"
+    },
+    {
+      "title": "Rangka atap baja ringan sudah terpasang",
+      "desc": "Alhamdulillah, rangka atap baja ringan Masjid Nurul Falah telah terpasang pada 12 Desember 2026. Pemasangan tiang ditargetkan selesai pada 17 Desember 2026. Terima kasih kepada seluruh jamaah atas dukungan dan doanya. Mohon doa dan partisipasi jamaah agar pembangunan masjid berjalan lancar hingga selesai.",
+      "badge": "Pekerjaan lapangan",
+      "status": "Dalam Proses",
+      "timeline": "16 Desember 2026",
+      "photos": [
+        {
+          "title": "Rangka atap baja ringan terpasang di samping Masjid Nurul Falah",
+          "desc": "Rangka atap baja ringan yang sudah terpasang di samping Masjid Nurul Falah.",
+          "filename": "2026-12-16-rangka-atap.webp"
+        }
+      ],
+      "id": "rangka-atap-desember"
+    },
+    {
+      "title": "Salah satu besi cakar ayam selesai dibuat",
+      "desc": "Alhamdulillah, pembuatan salah satu besi cakar ayam sudah selesai. Besi cakar ayam tersebut siap dipasang pada Jumat, 25 Desember 2026.",
+      "badge": "Pekerjaan lapangan",
+      "status": "Dalam Proses",
+      "timeline": "18 Desember 2026",
+      "id": "besi-cakar-ayam"
+    },
+    {
+      "title": "Pembersihan area teras masjid dan pengangkutan puing tuntas",
+      "desc": "Alhamdulillah, hari ini pembersihan area teras masjid yang sudah dibongkar dan pengangkutan puing telah dituntaskan. Terima kasih kepada seluruh jamaah atas dukungan dan doanya.",
+      "badge": "Pekerjaan lapangan",
+      "status": "Selesai",
+      "timeline": "18 Desember 2026",
+      "photos": [
+        {
+          "title": "Area teras Masjid Nurul Falah yang sudah dibongkar dengan rangka baja di atasnya dan puing di bagian depan",
+          "desc": "Area teras masjid yang sudah dibongkar, dengan rangka baja di atasnya dan puing di bagian depan.",
+          "filename": "2026-12-18-pembersihan-teras-puing.webp"
+        }
+      ],
+      "id": "pembersihan-teras-puing"
     }
   ],
   "bankAccounts": [
