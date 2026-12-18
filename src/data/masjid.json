@@ -219,6 +219,18 @@
       "badge": "Pekerjaan lapangan",
       "status": "Dalam Proses",
       "timeline": "18 Desember 2026",
+      "photos": [
+        {
+          "title": "Besi cakar ayam yang sudah selesai dibuat",
+          "desc": "Besi cakar ayam di atas papan kayu di lokasi pembangunan, dengan bangunan hijau Masjid Nurul Falah di belakangnya.",
+          "filename": "2026-12-18-besi-cakar-ayam.webp"
+        },
+        {
+          "title": "Detail besi cakar ayam",
+          "desc": "Tampilan lebih dekat besi cakar ayam yang sudah dirangkai di atas papan kayu.",
+          "filename": "2026-12-18-besi-cakar-ayam-detail.webp"
+        }
+      ],
       "id": "besi-cakar-ayam"
     },
     {

@@ -33,6 +33,10 @@ export const kabar: CatalogPart = {
     "The demolished terrace area of Masjid Nurul Falah with the steel frame above it and rubble in the foreground",
     "منطقة شرفة مسجد نور الفلاح التي تم هدمها مع الهيكل الفولاذي فوقها والأنقاض في المقدمة",
   ),
+  "Besi cakar ayam yang sudah selesai dibuat di atas papan kayu, dengan bangunan hijau Masjid Nurul Falah di belakangnya": e(
+    "A finished cakar ayam foundation reinforcement on wooden boards, with the green Masjid Nurul Falah building behind it",
+    "حديد أساس «تشاكار أيّام» بعد اكتمال تصنيعه فوق ألواح خشبية، وخلفه مبنى مسجد نور الفلاح الأخضر",
+  ),
   "Rabu, 16 Desember 2026": e("Wednesday, 16 December 2026", "الأربعاء، 16 ديسمبر 2026"),
   "Rangka atap baja ringan sudah terpasang": e(
     "The lightweight steel roof frame is now installed",

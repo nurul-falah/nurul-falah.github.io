@@ -1,6 +1,22 @@
 import { e, type CatalogPart } from "./entry";
 
 export const content: CatalogPart = {
+  "Besi cakar ayam yang sudah selesai dibuat": e(
+    "A finished cakar ayam foundation reinforcement",
+    "حديد أساس «تشاكار أيّام» بعد اكتمال تصنيعه",
+  ),
+  "Besi cakar ayam di atas papan kayu di lokasi pembangunan, dengan bangunan hijau Masjid Nurul Falah di belakangnya.": e(
+    "A cakar ayam foundation reinforcement on wooden boards at the construction site, with the green Masjid Nurul Falah building behind it.",
+    "حديد أساس «تشاكار أيّام» فوق ألواح خشبية في موقع البناء، وخلفه مبنى مسجد نور الفلاح الأخضر.",
+  ),
+  "Detail besi cakar ayam": e(
+    "Close-up of the cakar ayam foundation reinforcement",
+    "لقطة مقرّبة لحديد أساس «تشاكار أيّام»",
+  ),
+  "Tampilan lebih dekat besi cakar ayam yang sudah dirangkai di atas papan kayu.": e(
+    "A closer view of the assembled cakar ayam foundation reinforcement on wooden boards.",
+    "منظر أقرب لحديد أساس «تشاكار أيّام» بعد تجميعه فوق ألواح خشبية.",
+  ),
   "16 Desember 2026": e("16 December 2026", "16 ديسمبر 2026"),
   "18 Desember 2026": e("18 December 2026", "18 ديسمبر 2026"),
   "Rangka atap baja ringan yang sudah terpasang di samping Masjid Nurul Falah.": e(

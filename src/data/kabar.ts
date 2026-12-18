@@ -46,6 +46,12 @@ export const kabarKegiatan: readonly KabarEntry[] = [
     dateLabel: "Jumat, 18 Desember 2026",
     title: "Salah satu besi cakar ayam selesai dibuat",
     body: "Alhamdulillah, pembuatan salah satu besi cakar ayam sudah selesai. Besi cakar ayam tersebut siap dipasang pada Jumat, 25 Desember 2026.",
+    image: {
+      src: "/images/berita/2026-12-18-besi-cakar-ayam.webp",
+      width: 1200,
+      height: 1600,
+      alt: "Besi cakar ayam yang sudah selesai dibuat di atas papan kayu, dengan bangunan hijau Masjid Nurul Falah di belakangnya",
+    },
   },
   {
     id: "2026-12-18-pembersihan-teras-puing",
