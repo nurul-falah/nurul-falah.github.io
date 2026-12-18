@@ -40,6 +40,28 @@ export type KabarEntry = KabarTanggal | KabarRutin;
 
 export const kabarKegiatan: readonly KabarEntry[] = [
   {
+    id: "2026-12-18-besi-cakar-ayam",
+    kind: "tanggal",
+    date: "2026-12-18",
+    dateLabel: "Jumat, 18 Desember 2026",
+    title: "Salah satu besi cakar ayam selesai dibuat",
+    body: "Alhamdulillah, pembuatan salah satu besi cakar ayam sudah selesai. Besi cakar ayam tersebut siap dipasang pada Jumat, 25 Desember 2026.",
+  },
+  {
+    id: "2026-12-18-pembersihan-teras-puing",
+    kind: "tanggal",
+    date: "2026-12-18",
+    dateLabel: "Jumat, 18 Desember 2026",
+    title: "Pembersihan area teras masjid dan pengangkutan puing tuntas",
+    body: "Alhamdulillah, hari ini pembersihan area teras masjid yang sudah dibongkar dan pengangkutan puing telah dituntaskan. Terima kasih kepada seluruh jamaah atas dukungan dan doanya.",
+    image: {
+      src: "/images/berita/2026-12-18-pembersihan-teras-puing.webp",
+      width: 1200,
+      height: 1600,
+      alt: "Area teras Masjid Nurul Falah yang sudah dibongkar dengan rangka baja di atasnya dan puing di bagian depan",
+    },
+  },
+  {
     id: "2026-12-16-progres-pembangunan",
     kind: "tanggal",
     date: "2026-12-16",
