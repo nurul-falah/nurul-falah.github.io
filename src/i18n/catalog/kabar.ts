@@ -12,6 +12,31 @@ export const kabar: CatalogPart = {
     "نبذة قصيرة عن أنشطة أهل مسجد نور الفلاح. أحدث الأخبار في الأعلى.",
   ),
   Terbaru: e("Newest", "الأحدث"),
+  "Jumat, 18 Desember 2026": e("Friday, 18 December 2026", "الجمعة، 18 ديسمبر 2026"),
+  "Salah satu besi cakar ayam selesai dibuat": e(
+    "One of the cakar ayam foundation reinforcements is finished",
+    "اكتمل تصنيع أحد حديد أساسات «تشاكار أيّام»",
+  ),
+  "Alhamdulillah, pembuatan salah satu besi cakar ayam sudah selesai. Besi cakar ayam tersebut siap dipasang pada Jumat, 25 Desember 2026.": e(
+    "Alhamdulillah, one of the cakar ayam foundation reinforcements has been finished. It is ready to be installed on Friday, 25 December 2026.",
+    "الحمد لله، اكتمل تصنيع أحد حديد أساسات «تشاكار أيّام». وهو جاهز للتركيب يوم الجمعة، 25 ديسمبر 2026.",
+  ),
+  "Pembersihan area teras masjid dan pengangkutan puing tuntas": e(
+    "Cleaning of the mosque terrace and rubble removal completed",
+    "اكتمال تنظيف منطقة شرفة المسجد ونقل الأنقاض",
+  ),
+  "Alhamdulillah, hari ini pembersihan area teras masjid yang sudah dibongkar dan pengangkutan puing telah dituntaskan. Terima kasih kepada seluruh jamaah atas dukungan dan doanya.": e(
+    "Alhamdulillah, today the cleaning of the demolished mosque terrace area and the removal of the rubble were completed. Thank you to all the congregation for your support and prayers.",
+    "الحمد لله، اكتمل اليوم تنظيف منطقة شرفة المسجد التي تم هدمها ونقل الأنقاض. شكراً لجميع المصلين على دعمهم ودعائهم.",
+  ),
+  "Area teras Masjid Nurul Falah yang sudah dibongkar dengan rangka baja di atasnya dan puing di bagian depan": e(
+    "The demolished terrace area of Masjid Nurul Falah with the steel frame above it and rubble in the foreground",
+    "منطقة شرفة مسجد نور الفلاح التي تم هدمها مع الهيكل الفولاذي فوقها والأنقاض في المقدمة",
+  ),
+  "Besi cakar ayam yang sudah selesai dibuat di atas papan kayu, dengan bangunan hijau Masjid Nurul Falah di belakangnya": e(
+    "A finished cakar ayam foundation reinforcement on wooden boards, with the green Masjid Nurul Falah building behind it",
+    "حديد أساس «تشاكار أيّام» بعد اكتمال تصنيعه فوق ألواح خشبية، وخلفه مبنى مسجد نور الفلاح الأخضر",
+  ),
   "Rabu, 16 Desember 2026": e("Wednesday, 16 December 2026", "الأربعاء، 16 ديسمبر 2026"),
   "Rangka atap baja ringan sudah terpasang": e(
     "The lightweight steel roof frame is now installed",

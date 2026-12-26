@@ -557,7 +557,7 @@ export function WakafPembangunanSection({ onOpenWakaf, onNavigate }: WakafSectio
                               const phaseGalleryItems: GalleryItem[] = photos.map((item) => ({
                                 url: item.filename && phaseImageMap[item.filename]
                                   ? phaseImageMap[item.filename]
-                                  : `./images/construction/${item.filename}`,
+                                  : `/images/construction/${item.filename}`,
                                 title: item.title,
                                 desc: item.desc,
                                 phaseBadge: phase.badge,
@@ -618,7 +618,7 @@ export function WakafPembangunanSection({ onOpenWakaf, onNavigate }: WakafSectio
                                     const posterUrl = vid.poster && phaseImageMap[vid.poster]
                                       ? phaseImageMap[vid.poster]
                                       : vid.poster
-                                      ? `./images/construction/${vid.poster}`
+                                      ? `/images/construction/${vid.poster}`
                                       : undefined;
                                     return (
                                       <div
@@ -690,7 +690,7 @@ export function WakafPembangunanSection({ onOpenWakaf, onNavigate }: WakafSectio
                 const videos = "videos" in work ? work.videos : undefined;
                 const isOpen = openPhotoPhases[work.id] !== false;
                 const galleryItems: GalleryItem[] = photos.map((item) => ({
-                  url: phaseImageMap[item.filename] ?? `./images/construction/${item.filename}`,
+                  url: phaseImageMap[item.filename] ?? `/images/construction/${item.filename}`,
                   title: item.title,
                   desc: item.desc,
                   phaseBadge: work.badge,
@@ -725,7 +725,7 @@ export function WakafPembangunanSection({ onOpenWakaf, onNavigate }: WakafSectio
                         {work.milestone && (
                           <p className="text-[11px] text-slate-500 leading-relaxed mt-1">{tx(work.milestone)}</p>
                         )}
-                        {work.progressPercent > 0 && (
+                        {typeof work.progressPercent === "number" && work.progressPercent > 0 && (
                           <div className="space-y-1 pt-2">
                             <div className="flex items-center justify-between text-[10px] text-slate-500 font-medium">
                               <span>{tx("Progres fisik pekerjaan ini:")}</span>
@@ -804,7 +804,7 @@ export function WakafPembangunanSection({ onOpenWakaf, onNavigate }: WakafSectio
                               <div className="grid sm:grid-cols-2 gap-3">
                                 {videos.map((vid) => {
                                   const posterUrl = vid.poster
-                                    ? phaseImageMap[vid.poster] ?? `./images/construction/${vid.poster}`
+                                    ? phaseImageMap[vid.poster] ?? `/images/construction/${vid.poster}`
                                     : undefined;
                                   return (
                                     <div key={vid.filename} className="rounded-xl overflow-hidden border border-slate-200 bg-white">
