@@ -10,6 +10,7 @@ const SPA_ROUTES = [
   "cara-berdonasi",
   "news",
   "plan",
+  "laporan-kas",
   "kabar-kegiatan",
   "pilar",
   "jadwal",

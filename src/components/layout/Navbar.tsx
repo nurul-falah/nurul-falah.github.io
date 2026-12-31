@@ -33,6 +33,7 @@ export function Navbar({
     { label: tx("Struktur Organisasi"), shortLabel: tx("Struktur"), href: "/struktur-organisasi" },
     { label: tx("Desain Masjid"), shortLabel: tx("Desain"), href: "/desain-masjid" },
     { label: tx("Wakaf Pembangunan"), shortLabel: tx("Wakaf"), href: "/wakaf-pembangunan", highlight: true },
+    { label: tx("Laporan Kas"), shortLabel: tx("Laporan Kas"), href: "/laporan-kas" },
     { label: tx("Skema Pendanaan"), shortLabel: tx("Pendanaan"), href: "/pendanaan" },
     { label: tx("Cara Berdonasi"), shortLabel: tx("Cara Berdonasi"), href: "/cara-berdonasi", mobileOnly: true },
   ];

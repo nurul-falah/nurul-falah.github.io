@@ -1,0 +1,59 @@
+/**
+ * Laporan kas mingguan shown on the Laporan Kas page (/laporan-kas).
+ * Newest report first. To add a new week, add an entry at the top and remove
+ * the temporary template entry if it is still present.
+ * Copy figures exactly from the official report. Never enter donor names,
+ * personal names, phone numbers, or bank account numbers here.
+ */
+
+/** Amount in rupiah. null means the figure has not been provided yet. */
+export type JumlahRupiah = number | null;
+
+export interface LaporanKasMingguan {
+  id: string;
+  /** First day of the reporting period, YYYY-MM-DD. */
+  periodeMulai: string | null;
+  /** Last day of the reporting period, YYYY-MM-DD. */
+  periodeSelesai: string | null;
+  kasDkm: {
+    saldoAwal: JumlahRupiah;
+    pemasukan: JumlahRupiah;
+    pengeluaran: JumlahRupiah;
+    saldoAkhir: JumlahRupiah;
+  };
+  kasPembangunan: {
+    saldoAwal: JumlahRupiah;
+    donasiMasuk: JumlahRupiah;
+    belanjaMaterial: JumlahRupiah;
+    upahKonsumsi: JumlahRupiah;
+    saldoAkhir: JumlahRupiah;
+  };
+  /** One-line progress update in Indonesian, with optional English and Arabic translations. */
+  progres: {
+    id: string;
+    en?: string;
+    ar?: string;
+  } | null;
+}
+
+export const laporanKas: readonly LaporanKasMingguan[] = [
+  {
+    id: "templat",
+    periodeMulai: null,
+    periodeSelesai: null,
+    kasDkm: {
+      saldoAwal: null,
+      pemasukan: null,
+      pengeluaran: null,
+      saldoAkhir: null,
+    },
+    kasPembangunan: {
+      saldoAwal: null,
+      donasiMasuk: null,
+      belanjaMaterial: null,
+      upahKonsumsi: null,
+      saldoAkhir: null,
+    },
+    progres: null,
+  },
+];
