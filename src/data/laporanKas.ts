@@ -53,14 +53,14 @@ export const laporanKas: readonly LaporanKasMingguan[] = [
       saldoAkhir: 1468773,
     },
     kasPembangunan: {
-      saldoAwal: 77712500,
+      saldoAwal: 57712500,
       donasiMasuk: 0,
       belanjaMaterial: 0,
       upahKonsumsi: 0,
-      saldoAkhir: 77712500,
+      saldoAkhir: 57712500,
     },
     catatanPembangunan:
-      "Gabungan catatan kas renovasi masjid dan kas teras/majlis. Angka mengikuti transaksi terakhir yang tercatat; jurnal renovasi utama terakhir mencatat transaksi pada 11 September 2026, dan kas teras/majlis pada 25 Desember 2026.",
+      "Gabungan kas tunai renovasi masjid dan kas teras/majlis. Donasi berupa material senilai Rp20.000.000 tidak dihitung sebagai saldo kas. Jurnal renovasi utama terakhir mencatat transaksi pada 11 September 2026, dan kas teras/majlis pada 25 Desember 2026.",
     progres: null,
   },
 ];
