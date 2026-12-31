@@ -168,6 +168,12 @@ function WeeklyReport({ report }: { report: LaporanKasMingguan }) {
         />
       </div>
 
+      {report.catatanPembangunan && (
+        <p className="text-sm leading-relaxed text-slate-600">
+          <span className="font-semibold">{tx("B. Kas Pembangunan")}:</span> {tx(report.catatanPembangunan)}
+        </p>
+      )}
+
       <p className="rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-relaxed text-slate-700 shadow-sm break-words">
         <span className="font-bold text-slate-900">{tx("Progres minggu ini")}:</span>{" "}
         {progress ? <bdi>{progress}</bdi> : <span className="text-slate-500">{tx("Akan diperbarui")}</span>}

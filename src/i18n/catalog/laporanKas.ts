@@ -33,4 +33,8 @@ export const laporanKas: CatalogPart = {
     "This is a temporary report template. Figures will be added when they are available.",
     "هذا نموذج مؤقت للتقرير. ستُضاف الأرقام عند توفرها.",
   ),
+  "Gabungan catatan kas renovasi masjid dan kas teras/majlis. Angka mengikuti transaksi terakhir yang tercatat; jurnal renovasi utama terakhir mencatat transaksi pada 11 September 2026, dan kas teras/majlis pada 25 Desember 2026.": e(
+    "Combined records of the mosque renovation fund and the terrace/majlis fund. Figures follow the latest recorded transactions; the main renovation journal last recorded a transaction on 11 September 2026, and the terrace/majlis fund on 25 December 2026.",
+    "مجموع سجلات صندوق ترميم المسجد وصندوق ساحة المسجد والمجلس. تتبع الأرقام آخر المعاملات المسجلة؛ آخر معاملة مسجلة في سجل الترميم الرئيسي كانت في 11 سبتمبر 2026، وفي صندوق ساحة المسجد والمجلس في 25 ديسمبر 2026.",
+  ),
 };

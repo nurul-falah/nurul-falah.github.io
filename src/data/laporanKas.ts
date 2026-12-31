@@ -28,6 +28,8 @@ export interface LaporanKasMingguan {
     upahKonsumsi: JumlahRupiah;
     saldoAkhir: JumlahRupiah;
   };
+  /** Optional Indonesian note explaining the construction figures. */
+  catatanPembangunan?: string;
   /** One-line progress update in Indonesian, with optional English and Arabic translations. */
   progres: {
     id: string;
@@ -38,22 +40,27 @@ export interface LaporanKasMingguan {
 
 export const laporanKas: readonly LaporanKasMingguan[] = [
   {
-    id: "templat",
-    periodeMulai: null,
-    periodeSelesai: null,
+    // Sabtu setelah Jumat sebelumnya sampai Jumat 1 Januari 2027.
+    // Sumber: jurnal kas DKM dan dua catatan kas pembangunan (jurnal bangunan dan teras/majlis).
+    // Transaksi nol berarti tidak ada transaksi yang tercatat pada periode ini.
+    id: "2026-12-26",
+    periodeMulai: "2026-12-26",
+    periodeSelesai: "2027-01-01",
     kasDkm: {
-      saldoAwal: null,
-      pemasukan: null,
-      pengeluaran: null,
-      saldoAkhir: null,
+      saldoAwal: 1894773,
+      pemasukan: 0,
+      pengeluaran: 426000,
+      saldoAkhir: 1468773,
     },
     kasPembangunan: {
-      saldoAwal: null,
-      donasiMasuk: null,
-      belanjaMaterial: null,
-      upahKonsumsi: null,
-      saldoAkhir: null,
+      saldoAwal: 77712500,
+      donasiMasuk: 0,
+      belanjaMaterial: 0,
+      upahKonsumsi: 0,
+      saldoAkhir: 77712500,
     },
+    catatanPembangunan:
+      "Gabungan catatan kas renovasi masjid dan kas teras/majlis. Angka mengikuti transaksi terakhir yang tercatat; jurnal renovasi utama terakhir mencatat transaksi pada 11 September 2026, dan kas teras/majlis pada 25 Desember 2026.",
     progres: null,
   },
 ];
