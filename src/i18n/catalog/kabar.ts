@@ -12,6 +12,22 @@ export const kabar: CatalogPart = {
     "نبذة قصيرة عن أنشطة أهل مسجد نور الفلاح. أحدث الأخبار في الأعلى.",
   ),
   Terbaru: e("Newest", "الأحدث"),
+  "Jumat, 1 Januari 2027": e(
+    "Friday, 1 January 2027",
+    "الجمعة، 1 يناير 2027",
+  ),
+  "Progres Teras Utara Masjid, 1 Januari 2027": e(
+    "Progress on the Mosque's North Terrace, 1 January 2027",
+    "تقدّم أعمال الشرفة الشمالية للمسجد، 1 يناير 2027",
+  ),
+  "Alhamdulillah, rangka atap baja ringan teras utara Masjid Nurul Falah sudah berdiri penuh. Material berupa batu pecah dan karung pasir, serta kayu bekisting, sudah tersedia di lokasi. Mohon doa dan dukungan jamaah agar pembangunan masjid berjalan lancar hingga selesai.": e(
+    "Alhamdulillah, the lightweight steel roof frame of the north terrace of Masjid Nurul Falah is fully standing. Materials, including crushed stone and sacks of sand, as well as timber for formwork, are already on site. We ask the congregation for prayers and support so that the mosque construction proceeds smoothly until completion.",
+    "الحمد لله، أصبح إطار السقف من الفولاذ الخفيف للشرفة الشمالية لمسجد نور الفلاح قائماً بالكامل. وتتوفر في الموقع المواد، ومنها الحصى وأكياس الرمل، بالإضافة إلى أخشاب قوالب الصب. نسأل المصلين الدعاء والدعم حتى يسير بناء المسجد بسهولة حتى اكتماله.",
+  ),
+  "Rangka atap baja ringan teras utara Masjid Nurul Falah yang sudah berdiri, dengan batu pecah, karung pasir, dan kayu bekisting di bagian depan": e(
+    "The standing lightweight steel roof frame of the north terrace of Masjid Nurul Falah, with crushed stone, sacks of sand, and formwork timber in the foreground",
+    "إطار السقف من الفولاذ الخفيف للشرفة الشمالية لمسجد نور الفلاح قائماً، وفي المقدمة حصى وأكياس رمل وأخشاب قوالب الصب",
+  ),
   "Jumat, 18 Desember 2026": e("Friday, 18 December 2026", "الجمعة، 18 ديسمبر 2026"),
   "Salah satu besi cakar ayam selesai dibuat": e(
     "One of the cakar ayam foundation reinforcements is finished",

@@ -40,6 +40,20 @@ export type KabarEntry = KabarTanggal | KabarRutin;
 
 export const kabarKegiatan: readonly KabarEntry[] = [
   {
+    id: "2027-01-01-progres-teras-utara",
+    kind: "tanggal",
+    date: "2027-01-01",
+    dateLabel: "Jumat, 1 Januari 2027",
+    title: "Progres Teras Utara Masjid, 1 Januari 2027",
+    body: "Alhamdulillah, rangka atap baja ringan teras utara Masjid Nurul Falah sudah berdiri penuh. Material berupa batu pecah dan karung pasir, serta kayu bekisting, sudah tersedia di lokasi. Mohon doa dan dukungan jamaah agar pembangunan masjid berjalan lancar hingga selesai.",
+    image: {
+      src: "/images/berita/2027-01-01-teras-utara-rangka-baja-ringan.webp",
+      width: 1200,
+      height: 1600,
+      alt: "Rangka atap baja ringan teras utara Masjid Nurul Falah yang sudah berdiri, dengan batu pecah, karung pasir, dan kayu bekisting di bagian depan",
+    },
+  },
+  {
     id: "2026-12-18-besi-cakar-ayam",
     kind: "tanggal",
     date: "2026-12-18",
