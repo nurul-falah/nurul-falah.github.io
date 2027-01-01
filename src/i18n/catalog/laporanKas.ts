@@ -33,4 +33,8 @@ export const laporanKas: CatalogPart = {
     "This is a temporary report template. Figures will be added when they are available.",
     "هذا نموذج مؤقت للتقرير. ستُضاف الأرقام عند توفرها.",
   ),
+  "Gabungan kas tunai renovasi masjid dan kas teras/majlis. Donasi berupa material senilai Rp20.000.000 tidak dihitung sebagai saldo kas. Jurnal renovasi utama terakhir mencatat transaksi pada 11 September 2026, dan kas teras/majlis pada 25 Desember 2026.": e(
+    "Combined cash of the mosque renovation fund and the terrace/majlis fund. An in-kind material donation worth Rp20.000.000 is not counted as cash. The main renovation journal last recorded a transaction on 11 September 2026, and the terrace/majlis fund on 25 December 2026.",
+    "مجموع النقد في صندوق ترميم المسجد وصندوق ساحة المسجد والمجلس. لا يُحتسب تبرع عيني بمواد بناء قيمته 20.000.000 روبية ضمن الرصيد النقدي. آخر معاملة مسجلة في سجل الترميم الرئيسي كانت في 11 سبتمبر 2026، وفي صندوق ساحة المسجد والمجلس في 25 ديسمبر 2026.",
+  ),
 };
